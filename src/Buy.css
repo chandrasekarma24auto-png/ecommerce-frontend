@@ -1,0 +1,37 @@
+/*.buy-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f5f0ff;
+}
+
+.buy-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+.buy-container h1 {
+  color: purple;
+  font-size: 40px;
+}
+
+.buy-container p {
+  font-size: 20px;
+}
+
+.continue-btn {
+  background: purple;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.continue-btn:hover {
+  background: #6a0dad;
+}*/
